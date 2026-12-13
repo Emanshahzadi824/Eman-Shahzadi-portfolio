@@ -1,0 +1,31 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f7f8f9;color:#333}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:#fff;position:sticky;top:0;z-index:10}
+nav h2{letter-spacing:3px}
+nav a{margin-left:20px;text-decoration:none;color:#555;font-size:14px}
+nav a:hover{color:#0000}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:60px 8%;background:#e9e8e6;min-height:80vh}
+.hero-text h1{font-size:48px;margin-bottom:10px}
+.hero-text p{color:#666;margin-bottom:20px}
+.btn{background:black;color:#fff;padding:12px 28px;border:none;border-radius:30px;cursor:pointer;font-size:15px}
+.hero img{width:380px;border-radius:10px;object-fit:cover}
+.section{padding:60px 8%;text-align:center}
+.section h2{font-size:32px;margin-bottom:10px}
+.section p{color:#777;max-width:700px;margin:0 auto 30px}
+.about{display:flex;gap:40px;text-align:left;align-items:flex-start}
+.about img{width:300px;border-radius:8px}
+.left{text-align:left;margin:15px 0 !important}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}
+.info p{margin:0 !important;text-align:left}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:20px;text-align:left;max-width:900px;margin:auto}
+.bar{background:#ddd;height:10px;border-radius:10px;overflow:hidden;margin:8px 0 15px}
+.bar span{display:block;height:100%;background:black}
+.facts{display:flex;justify-content:space-around;max-width:900px;margin:auto}
+.facts h3{font-size:36px;color:black}
+.cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;max-width:1000px;margin:auto}
+.card{background:#fff;padding:30px;border-radius:10px;box-shadow:0 0 20px #eee}
+.card h3{margin:15px 0 10px}
+.contact-box{display:flex;gap:40px;text-align:left;max-width:1000px;margin:auto}
+.contact-box input,.contact-box textarea{width:100%;padding:12px;margin-bottom:15px;border:1px solid #ddd;border-radius:5px}
+footer{background:#e9e8e6;padding:30px;text-align:center;margin-top:40px}
+@media(max-width:768px){.hero,.about,.contact-box{flex-direction:column}.hero img,.about img{width:100%}.cards,.skills,.info{grid-template-columns:1fr}}
